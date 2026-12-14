@@ -11,6 +11,7 @@ from config import (
     POLL_MS,
     SPOTIFY_PROC,
     CPU_THRESHOLD,
+    RAM_THRESHOLD,
     NIGHT_START,
     NIGHT_END,
 )
@@ -29,6 +30,7 @@ class Triggers(QObject):
             ("music", self._music_playing, "music"),
             ("night", self._late_night, "late_night"),
             ("busy", self._high_cpu, "busy"),
+            ("SAM Altman Attacked", self._sam_altman_attacked, "sam_altman_attacked"),
             ("battery_low", self._battery_low, "battery_low"),
             ("charging", self._battery_charging, "charging"),
         ]
@@ -80,6 +82,9 @@ class Triggers(QObject):
 
     def _high_cpu(self):
         return psutil.cpu_percent() >= CPU_THRESHOLD
+
+    def _sam_altman_attacked(self):
+        return psutil.virtual_memory().percent >= RAM_THRESHOLD
 
     def _battery_low(self):
         try:
