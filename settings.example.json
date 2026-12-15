@@ -4,6 +4,7 @@
   "ALLOW_WANDER": true,
   "ALLOW_SLEEP": true,
   "CPU_THRESHOLD": 70,
+  "RAM_THRESHOLD": 80,
   "NIGHT_START": 23,
   "NIGHT_END": 5,
   "TALK_COOLDOWN_S": 8,

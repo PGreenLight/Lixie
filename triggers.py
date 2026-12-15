@@ -30,7 +30,7 @@ class Triggers(QObject):
             ("music", self._music_playing, "music"),
             ("night", self._late_night, "late_night"),
             ("busy", self._high_cpu, "busy"),
-            ("SAM Altman Attacked", self._sam_altman_attacked, "sam_altman_attacked"),
+            ("sam_altman_attacked", self._sam_altman_attacked, "sam_altman_attacked"),
             ("battery_low", self._battery_low, "battery_low"),
             ("charging", self._battery_charging, "charging"),
         ]

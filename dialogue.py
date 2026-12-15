@@ -27,6 +27,10 @@ Lixie_LINES = {
             "did you open 500 chrome tabs again?",
             "i know you are busy but i need attention",
         ],
+        "sam_altman_attacked": [
+            "purrr sam altman is trying to steal ur memory"
+            "sam altman is trying to be sneaky but i got him"
+        ],
         "pet": [
             "ohom do that more offten",
             "mhm, yeh, keep doing that",
