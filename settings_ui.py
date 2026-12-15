@@ -112,6 +112,17 @@ class SettingsDialog(QDialog):
             self.cpu_spin,
         )
 
+
+        self.memory_spin = QSpinBox()
+        self.memory_spin.setRange(1, 100)
+        self.memory_spin.setSuffix(" %")
+        self.memory_spin.setValue(config.RAM_THRESHOLD)
+
+        behavior_layout.addRow(
+            "Sam altman attack Threshold:",
+            self.memory_spin
+        )
+
         self.night_start_spin = QSpinBox()
         self.night_start_spin.setRange(0, 23)
         self.night_start_spin.setSuffix(":00")
