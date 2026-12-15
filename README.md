@@ -83,7 +83,7 @@ python3 main.py
 
 ## Configuration
 
-Here's config file `~/.config/desktop-mate/settings.json` for easy access use built-in setting
+Here's config file `~/.config/lixie/settings.json` for easy access use built-in setting
 
 ---
 
