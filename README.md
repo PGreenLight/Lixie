@@ -45,16 +45,26 @@ A Lixie For everyone
 
 ### Prerequisites
 
-- Linux (X11 or Wayland with XWayland)
+- Linux (X11 or Wayland with XWayland) OR Windows(buggy)
 - Python 3.8+
 
-### installation
+### installation(Linux)
 
 ```bash
 git clone https://github.com/PGreenLight/Lixie.git
 cd Lixie
 python -m venv .venv && source .venv/bin/activate
 pip install PyQt5 Pillow psutil
+python3 main.py
+```
+
+### installation(Windows)
+
+```bash
+#install git first
+git clone https://github.com/PGreenLight/Lixie.git
+cd Lixie
+py -m pip install PyQt5 Pillow psutil
 python3 main.py
 ```
 
