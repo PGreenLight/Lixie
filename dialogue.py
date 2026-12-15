@@ -28,7 +28,7 @@ Lixie_LINES = {
             "i know you are busy but i need attention",
         ],
         "sam_altman_attacked": [
-            "purrr sam altman is trying to steal ur memory"
+            "purrr sam altman is trying to steal ur memory",
             "sam altman is trying to be sneaky but i got him"
         ],
         "pet": [
