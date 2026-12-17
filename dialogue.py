@@ -8,6 +8,75 @@ import config
 from config import BUBBLE_MS
 
 Lixie_LINES = {
+    "guardian": {
+        "music": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "late_night": [
+            "",
+            "",
+            "",
+            '',
+        ],
+        "busy": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "sam_altman_attacked": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "pet": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "battery_low": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "charging": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "tossed": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "wake": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "sleep": [
+            "",
+            "",
+            "",
+            "",
+        ],
+        "idle_thought": [
+            "",
+            "",
+            "",
+            "",
+            "",
+        ]
+    },
     "cat": {
         "music": [
             "Oh yeah, this song is purrfect!",
