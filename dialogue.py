@@ -19,7 +19,7 @@ Lixie_LINES = {
             "knighty knight",
             "Don't make me give you sleeping pills again.",
             "it's getting late i'll protect you get some sleep",
-            "you we're productive enough today close your eyes",
+            "you were productive enough today close your eyes",
         ],
         "busy": [
             "uh didn't i tell u don't get your cpu above the limit",
@@ -61,20 +61,20 @@ Lixie_LINES = {
             "w-what i wasn't sleep i was...",
             "don't ask.",
             "i wasn't",
-            "sometimes i wanna cut you're neck",
+            "sometimes i wanna cut your neck",
         ],
         "sleep": [
             "protect. protect",
             "z.z.z",
-            "san altman won't dare",
+            "sam altman won't dare",
             "i tried till last second to not",
         ],
         "idle_thought": [
             "i will protect you no matter the cost!",
             "you know im really proud of you",
-            "",
-            "",
-            "",
+            "don't u think this is too unproductive?",
+            "oh i wish sam altman leave us today",
+            "sometimes check for an update!",
         ]
     },
     "cat": {
